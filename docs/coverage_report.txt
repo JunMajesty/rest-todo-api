@@ -1,0 +1,12 @@
+........                                                                 [100%]
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.14.3-final-0 _______________
+
+Name              Stmts   Miss  Cover   Missing
+-----------------------------------------------
+app\__init__.py      69      0   100%
+app\models.py        10      0   100%
+-----------------------------------------------
+TOTAL                79      0   100%
+Coverage HTML written to dir docs/coverage_html
+8 passed in 7.30s
