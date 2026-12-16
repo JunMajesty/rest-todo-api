@@ -1,0 +1,6 @@
+rows in table: 50000
+rounds per query: 50 (median reported)
+upstream O(n) list scan + filter : 335.284 ms
+fork primary-key SELECT           : 0.324 ms
+speedup                           : 1036.11x
+note: local SQLite disk file; numbers are from this run only.
